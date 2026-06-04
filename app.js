@@ -8,8 +8,8 @@ const apps = [
     tags: ["Modbus TCP", "Yerel ağ", "Saha aracı"],
     image: "assets/modus-explorer-android.png",
     links: [
-      { label: "Detaylar", href: "#modbus-explorer" },
-      { label: "Destek", href: "mailto:hsnbrn@me.com?subject=Modbus%20Explorer" }
+      { label: "Detaylar", href: "apps/modbus-explorer.html" },
+      { label: "Destek", href: "support/modbus-explorer.html" }
     ]
   },
   {
