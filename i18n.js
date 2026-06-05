@@ -76,6 +76,8 @@ const translations = {
     "privacy.accountText": "Uygulama kullanıcı hesabı oluşturmaz, oturum açma sistemi içermez ve çocuklara yönelik olarak tasarlanmamıştır.",
     "privacy.storageTitle": "Veri saklama",
     "privacy.storageText": "Uygulama, tarama sonuçlarını HB Projects tarafından yönetilen uzak bir veritabanında saklamaz. Kullanıcının cihazında oluşturduğu dosyalar veya raporlar, kullanıcının cihaz ayarlarına ve kendi paylaşım tercihlerine bağlıdır.",
+    "privacy.deletionTitle": "Veri silme talepleri",
+    "privacy.deletionText": "Modbus Explorer kullanıcı hesabı oluşturmaz ve HB Projects tarafından yönetilen bir uzak veritabanında tarama sonucu saklamaz. Kullanıcı, cihazında oluşturduğu CSV/PDF raporları ve paylaşılan dosyaları cihazından silebilir. Uygulama veya gizlilik politikasıyla ilgili veri silme talebi için hsnbrn@me.com adresine e-posta gönderilebilir. Talepte, kullanılan uygulama adı ve silinmesi istenen veri türü belirtilmelidir. HB Projects tarafından saklanan destek yazışmaları veya talep kayıtları varsa, yasal yükümlülük gerektirmeyen kayıtlar makul süre içinde silinir.",
     "privacy.changesTitle": "Değişiklikler",
     "privacy.changesText": "Bu gizlilik politikası gerektiğinde güncellenebilir. Güncel sürüm bu sayfada yayınlanır.",
     "privacy.contactText": "Gizlilik politikası veya uygulama hakkında sorular için"
@@ -146,6 +148,8 @@ const translations = {
     "privacy.accountText": "The app does not create user accounts, does not include a login system, and is not designed for children.",
     "privacy.storageTitle": "Data retention",
     "privacy.storageText": "The app does not store scan results in a remote database managed by HB Projects. Files or reports created on the user's device depend on the user's device settings and sharing choices.",
+    "privacy.deletionTitle": "Data deletion requests",
+    "privacy.deletionText": "Modbus Explorer does not create user accounts and does not store scan results in a remote database managed by HB Projects. Users can delete CSV/PDF reports and shared files from their own device. To request deletion of data related to the app or this privacy policy, email hsnbrn@me.com. The request should include the app name and the type of data to be deleted. If HB Projects stores support correspondence or request records, records that are not required for legal obligations will be deleted within a reasonable period.",
     "privacy.changesTitle": "Changes",
     "privacy.changesText": "This privacy policy may be updated when needed. The current version is published on this page.",
     "privacy.contactText": "For questions about this privacy policy or the app, email"
