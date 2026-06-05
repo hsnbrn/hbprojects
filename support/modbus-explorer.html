@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-page="support">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Modbus Explorer destek sayfası. Kurulum, yerel ağ izni, cihaz keşfi ve iletişim bilgileri.">
     <title>Modbus Explorer Destek | HB Projects</title>
-    <link rel="stylesheet" href="/styles.css?v=13">
+    <link rel="stylesheet" href="/styles.css?v=14">
   </head>
   <body>
     <header class="site-header">
@@ -15,61 +15,73 @@
       </a>
       <nav class="nav-links" aria-label="Sayfa gezinme">
         <a href="/apps/modbus-explorer.html">Modbus Explorer</a>
-        <a href="/legal/privacy/modbus-explorer.html">Gizlilik</a>
-        <a href="mailto:hsnbrn@me.com">İletişim</a>
+        <a href="/legal/privacy/modbus-explorer.html" data-i18n="global.privacy">Gizlilik</a>
+        <a href="mailto:hsnbrn@me.com" data-i18n="global.contact">İletişim</a>
+        <label class="language-switcher">
+          <span data-i18n="global.language">Dil</span>
+          <select id="language-select" aria-label="Dil seçimi">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="it">Italiano</option>
+            <option value="ru">Русский</option>
+            <option value="az">Azərbaycanca</option>
+          </select>
+        </label>
       </nav>
     </header>
 
     <main>
       <section class="subpage-hero narrow-hero">
         <div>
-          <p class="eyebrow">Destek</p>
-          <h1>Modbus Explorer destek</h1>
-          <p>
+          <p class="eyebrow" data-i18n="global.support">Destek</p>
+          <h1 data-i18n="support.title">Modbus Explorer destek</h1>
+          <p data-i18n="support.heroText">
             Yerel ağ taraması, cihaz bulunamaması, izinler ve raporlama konularında
             aşağıdaki başlıkları kontrol edebilir veya doğrudan destek isteyebilirsin.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="mailto:hsnbrn@me.com?subject=Modbus%20Explorer%20Destek">Mail gönder</a>
-            <a class="button secondary" href="/apps/modbus-explorer.html">Uygulamayı incele</a>
+            <a class="button primary" href="mailto:hsnbrn@me.com?subject=Modbus%20Explorer%20Destek" data-i18n="global.sendMail">Mail gönder</a>
+            <a class="button secondary" href="/apps/modbus-explorer.html" data-i18n="support.reviewApp">Uygulamayı incele</a>
           </div>
         </div>
       </section>
 
       <section class="content-section">
         <div class="section-heading compact">
-          <p class="eyebrow">Sık karşılaşılan durumlar</p>
-          <h2>Kontrol listesi</h2>
+          <p class="eyebrow" data-i18n="support.commonCases">Sık karşılaşılan durumlar</p>
+          <h2 data-i18n="support.checklist">Kontrol listesi</h2>
         </div>
         <div class="support-list">
           <article>
-            <h3>Cihaz bulunamıyor</h3>
-            <p>Telefonun veya tabletin hedef cihazlarla aynı yerel ağda olduğundan emin ol. VPN, misafir Wi-Fi ağı veya izole ağ ayarları cihaz keşfini engelleyebilir.</p>
+            <h3 data-i18n="support.case1Title">Cihaz bulunamıyor</h3>
+            <p data-i18n="support.case1Text">Telefonun veya tabletin hedef cihazlarla aynı yerel ağda olduğundan emin ol. VPN, misafir Wi-Fi ağı veya izole ağ ayarları cihaz keşfini engelleyebilir.</p>
           </article>
           <article>
-            <h3>Yerel ağ izni</h3>
-            <p>iOS tarafında yerel ağ erişimi izni verilmelidir. İzin kapatıldıysa sistem ayarlarından Modbus Explorer için yerel ağ erişimini tekrar aç.</p>
+            <h3 data-i18n="support.case2Title">Yerel ağ izni</h3>
+            <p data-i18n="support.case2Text">iOS tarafında yerel ağ erişimi izni verilmelidir. İzin kapatıldıysa sistem ayarlarından Modbus Explorer için yerel ağ erişimini tekrar aç.</p>
           </article>
           <article>
-            <h3>502 portu kapalı görünüyor</h3>
-            <p>Modbus TCP cihazında 502 portunun açık olduğundan, güvenlik duvarı veya router kuralı tarafından engellenmediğinden emin ol.</p>
+            <h3 data-i18n="support.case3Title">502 portu kapalı görünüyor</h3>
+            <p data-i18n="support.case3Text">Modbus TCP cihazında 502 portunun açık olduğundan, güvenlik duvarı veya router kuralı tarafından engellenmediğinden emin ol.</p>
           </article>
           <article>
-            <h3>Cihaz kimliği okunmuyor</h3>
-            <p>Bazı cihazlar Modbus cihaz kimliği sorgularını desteklemeyebilir. Bu durumda cihaz erişilebilir olsa bile üretici veya model bilgisi alınamayabilir.</p>
+            <h3 data-i18n="support.case4Title">Cihaz kimliği okunmuyor</h3>
+            <p data-i18n="support.case4Text">Bazı cihazlar Modbus cihaz kimliği sorgularını desteklemeyebilir. Bu durumda cihaz erişilebilir olsa bile üretici veya model bilgisi alınamayabilir.</p>
           </article>
           <article>
-            <h3>Rapor paylaşımı</h3>
-            <p>Rapor veya dışa aktarım işlemlerinde paylaşım ekranı açılmıyorsa cihazın dosya paylaşım ve depolama izinlerini kontrol et.</p>
+            <h3 data-i18n="support.case5Title">Rapor paylaşımı</h3>
+            <p data-i18n="support.case5Text">Rapor veya dışa aktarım işlemlerinde paylaşım ekranı açılmıyorsa cihazın dosya paylaşım ve depolama izinlerini kontrol et.</p>
           </article>
         </div>
       </section>
 
       <section class="contact-band">
         <div>
-          <p class="eyebrow">Destek e-postası</p>
-          <h2>Teknik destek için yaz</h2>
-          <p>Mesajına cihaz modeli, işletim sistemi, ağ aralığı ve karşılaştığın ekranı eklersen daha hızlı yardımcı olabiliriz.</p>
+          <p class="eyebrow" data-i18n="support.supportEmail">Destek e-postası</p>
+          <h2 data-i18n="support.contactTitle">Teknik destek için yaz</h2>
+          <p data-i18n="support.contactText">Mesajına cihaz modeli, işletim sistemi, ağ aralığı ve karşılaştığın ekranı eklersen daha hızlı yardımcı olabiliriz.</p>
         </div>
         <a class="button primary" href="mailto:hsnbrn@me.com?subject=Modbus%20Explorer%20Destek">hsnbrn@me.com</a>
       </section>
@@ -79,5 +91,6 @@
       <span>HB Projects</span>
       <span>© 2026</span>
     </footer>
+    <script src="/i18n.js?v=1"></script>
   </body>
 </html>

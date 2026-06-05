@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-page="privacy">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Modbus Explorer gizlilik politikası. Uygulamanın yerel ağ taraması, veri kullanımı ve iletişim bilgileri.">
     <title>Modbus Explorer Gizlilik Politikası | HB Projects</title>
-    <link rel="stylesheet" href="/styles.css?v=13">
+    <link rel="stylesheet" href="/styles.css?v=14">
   </head>
   <body>
     <header class="site-header">
@@ -15,68 +15,80 @@
       </a>
       <nav class="nav-links" aria-label="Sayfa gezinme">
         <a href="/apps/modbus-explorer.html">Modbus Explorer</a>
-        <a href="/support/modbus-explorer.html">Destek</a>
-        <a href="mailto:hsnbrn@me.com">İletişim</a>
+        <a href="/support/modbus-explorer.html" data-i18n="global.support">Destek</a>
+        <a href="mailto:hsnbrn@me.com" data-i18n="global.contact">İletişim</a>
+        <label class="language-switcher">
+          <span data-i18n="global.language">Dil</span>
+          <select id="language-select" aria-label="Dil seçimi">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="it">Italiano</option>
+            <option value="ru">Русский</option>
+            <option value="az">Azərbaycanca</option>
+          </select>
+        </label>
       </nav>
     </header>
 
     <main>
       <section class="subpage-hero narrow-hero">
         <div>
-          <p class="eyebrow">Gizlilik politikası</p>
+          <p class="eyebrow" data-i18n="global.privacyPolicy">Gizlilik politikası</p>
           <h1>Modbus Explorer</h1>
-          <p>
+          <p data-i18n="privacy.heroText">
             Bu politika, Modbus Explorer uygulamasının hangi teknik verileri işlediğini,
             bu verilerin nasıl kullanıldığını ve kullanıcıyla nasıl ilişkilendirildiğini açıklar.
           </p>
-          <p class="policy-date">Yürürlük tarihi: 5 Haziran 2026</p>
+          <p class="policy-date" data-i18n="privacy.effectiveDate">Yürürlük tarihi: 5 Haziran 2026</p>
         </div>
       </section>
 
       <section class="policy-content">
         <article>
-          <h2>Kısa özet</h2>
-          <p>Modbus Explorer hesap oluşturma gerektirmez. Uygulama, kullanıcının bağlı olduğu yerel ağda Modbus TCP cihazlarını bulmak için ağ taraması yapar. HB Projects sunucularına kişisel veri, cihaz listesi veya tarama sonucu göndermez.</p>
+          <h2 data-i18n="privacy.summaryTitle">Kısa özet</h2>
+          <p data-i18n="privacy.summaryText">Modbus Explorer hesap oluşturma gerektirmez. Uygulama, kullanıcının bağlı olduğu yerel ağda Modbus TCP cihazlarını bulmak için ağ taraması yapar. HB Projects sunucularına kişisel veri, cihaz listesi veya tarama sonucu göndermez.</p>
         </article>
 
         <article>
-          <h2>İşlenen teknik veriler</h2>
-          <p>Uygulama, cihaz keşfi sırasında yerel ağ IP adreslerini, 502 port durumunu, erişilebilir cihazların ağ bilgilerini ve destekleyen cihazlarda Modbus cihaz kimliği yanıtlarını işleyebilir. Bu bilgiler uygulama ekranında gösterilir ve kullanıcı tarafından dışa aktarılırsa rapora dahil edilebilir.</p>
+          <h2 data-i18n="privacy.dataTitle">İşlenen teknik veriler</h2>
+          <p data-i18n="privacy.dataText">Uygulama, cihaz keşfi sırasında yerel ağ IP adreslerini, 502 port durumunu, erişilebilir cihazların ağ bilgilerini ve destekleyen cihazlarda Modbus cihaz kimliği yanıtlarını işleyebilir. Bu bilgiler uygulama ekranında gösterilir ve kullanıcı tarafından dışa aktarılırsa rapora dahil edilebilir.</p>
         </article>
 
         <article>
-          <h2>Verilerin kullanımı</h2>
-          <p>Bu veriler yalnızca yerel ağdaki Modbus TCP cihazlarını tespit etmek, cihaz bilgilerini göstermek ve kullanıcının saha kontrolünü raporlayabilmesini sağlamak için kullanılır.</p>
+          <h2 data-i18n="privacy.useTitle">Verilerin kullanımı</h2>
+          <p data-i18n="privacy.useText">Bu veriler yalnızca yerel ağdaki Modbus TCP cihazlarını tespit etmek, cihaz bilgilerini göstermek ve kullanıcının saha kontrolünü raporlayabilmesini sağlamak için kullanılır.</p>
         </article>
 
         <article>
-          <h2>Veri paylaşımı ve aktarım</h2>
-          <p>Modbus Explorer, tarama sonuçlarını HB Projects'e veya üçüncü taraf bir sunucuya otomatik olarak göndermez. Kullanıcı bir CSV, PDF veya benzeri raporu dışa aktarır ya da paylaşırsa, bu paylaşım kullanıcının kendi seçimiyle gerçekleşir.</p>
+          <h2 data-i18n="privacy.shareTitle">Veri paylaşımı ve aktarım</h2>
+          <p data-i18n="privacy.shareText">Modbus Explorer, tarama sonuçlarını HB Projects'e veya üçüncü taraf bir sunucuya otomatik olarak göndermez. Kullanıcı bir CSV, PDF veya benzeri raporu dışa aktarır ya da paylaşırsa, bu paylaşım kullanıcının kendi seçimiyle gerçekleşir.</p>
         </article>
 
         <article>
-          <h2>İzinler</h2>
-          <p>Uygulama, yerel ağ taraması yapabilmek için cihazın ağ bağlantısını kullanır. iOS tarafında yerel ağ erişimi izni istenebilir. Android tarafında ağ bağlantısı ve yerel ağ erişimi için gerekli sistem izinleri kullanılabilir.</p>
+          <h2 data-i18n="privacy.permissionsTitle">İzinler</h2>
+          <p data-i18n="privacy.permissionsText">Uygulama, yerel ağ taraması yapabilmek için cihazın ağ bağlantısını kullanır. iOS tarafında yerel ağ erişimi izni istenebilir. Android tarafında ağ bağlantısı ve yerel ağ erişimi için gerekli sistem izinleri kullanılabilir.</p>
         </article>
 
         <article>
-          <h2>Hesap ve çocuklara yönelik kullanım</h2>
-          <p>Uygulama kullanıcı hesabı oluşturmaz, oturum açma sistemi içermez ve çocuklara yönelik olarak tasarlanmamıştır.</p>
+          <h2 data-i18n="privacy.accountTitle">Hesap ve çocuklara yönelik kullanım</h2>
+          <p data-i18n="privacy.accountText">Uygulama kullanıcı hesabı oluşturmaz, oturum açma sistemi içermez ve çocuklara yönelik olarak tasarlanmamıştır.</p>
         </article>
 
         <article>
-          <h2>Veri saklama</h2>
-          <p>Uygulama, tarama sonuçlarını HB Projects tarafından yönetilen uzak bir veritabanında saklamaz. Kullanıcının cihazında oluşturduğu dosyalar veya raporlar, kullanıcının cihaz ayarlarına ve kendi paylaşım tercihlerine bağlıdır.</p>
+          <h2 data-i18n="privacy.storageTitle">Veri saklama</h2>
+          <p data-i18n="privacy.storageText">Uygulama, tarama sonuçlarını HB Projects tarafından yönetilen uzak bir veritabanında saklamaz. Kullanıcının cihazında oluşturduğu dosyalar veya raporlar, kullanıcının cihaz ayarlarına ve kendi paylaşım tercihlerine bağlıdır.</p>
         </article>
 
         <article>
-          <h2>Değişiklikler</h2>
-          <p>Bu gizlilik politikası gerektiğinde güncellenebilir. Güncel sürüm bu sayfada yayınlanır.</p>
+          <h2 data-i18n="privacy.changesTitle">Değişiklikler</h2>
+          <p data-i18n="privacy.changesText">Bu gizlilik politikası gerektiğinde güncellenebilir. Güncel sürüm bu sayfada yayınlanır.</p>
         </article>
 
         <article>
-          <h2>İletişim</h2>
-          <p>Gizlilik politikası veya uygulama hakkında sorular için <a href="mailto:hsnbrn@me.com">hsnbrn@me.com</a> adresine e-posta gönderebilirsin.</p>
+          <h2 data-i18n="global.contact">İletişim</h2>
+          <p><span data-i18n="privacy.contactText">Gizlilik politikası veya uygulama hakkında sorular için</span> <a href="mailto:hsnbrn@me.com">hsnbrn@me.com</a>.</p>
         </article>
       </section>
     </main>
@@ -85,5 +97,6 @@
       <span>HB Projects</span>
       <span>© 2026</span>
     </footer>
+    <script src="/i18n.js?v=1"></script>
   </body>
 </html>

@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-page="product">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Modbus Explorer, yerel agdaki Modbus TCP cihazlarini bulmaya ve cihaz bilgilerini raporlamaya yardimci olan iOS ve Android saha aracidir.">
     <title>Modbus Explorer | HB Projects</title>
-    <link rel="stylesheet" href="/styles.css?v=13">
+    <link rel="stylesheet" href="/styles.css?v=14">
   </head>
   <body>
     <header class="site-header">
@@ -14,26 +14,38 @@
         <span>HB Projects</span>
       </a>
       <nav class="nav-links" aria-label="Sayfa gezinme">
-        <a href="/#apps">Uygulamalar</a>
-        <a href="/support/modbus-explorer.html">Destek</a>
-        <a href="/legal/privacy/modbus-explorer.html">Gizlilik</a>
-        <a href="mailto:hsnbrn@me.com">İletişim</a>
+        <a href="/#apps" data-i18n="global.apps">Uygulamalar</a>
+        <a href="/support/modbus-explorer.html" data-i18n="global.support">Destek</a>
+        <a href="/legal/privacy/modbus-explorer.html" data-i18n="global.privacy">Gizlilik</a>
+        <a href="mailto:hsnbrn@me.com" data-i18n="global.contact">İletişim</a>
+        <label class="language-switcher">
+          <span data-i18n="global.language">Dil</span>
+          <select id="language-select" aria-label="Dil seçimi">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="it">Italiano</option>
+            <option value="ru">Русский</option>
+            <option value="az">Azərbaycanca</option>
+          </select>
+        </label>
       </nav>
     </header>
 
     <main>
       <section class="subpage-hero product-hero">
         <div>
-          <p class="eyebrow">Mobil saha aracı</p>
+          <p class="eyebrow" data-i18n="product.eyebrow">Mobil saha aracı</p>
           <h1>Modbus Explorer</h1>
-          <p>
+          <p data-i18n="product.heroText">
             Modbus Explorer, yerel ağdaki Modbus TCP cihazlarını tespit etmek, 502 portunu
             kontrol etmek ve cihaz kimliği bilgilerini okunabilir şekilde listelemek için
             geliştirilen iOS ve Android uygulamasıdır.
           </p>
           <div class="hero-actions" aria-label="Modbus Explorer bağlantıları">
-            <a class="button primary" href="/support/modbus-explorer.html">Destek al</a>
-            <a class="button secondary" href="/legal/privacy/modbus-explorer.html">Gizlilik politikası</a>
+            <a class="button primary" href="/support/modbus-explorer.html" data-i18n="product.supportCta">Destek al</a>
+            <a class="button secondary" href="/legal/privacy/modbus-explorer.html" data-i18n="global.privacyPolicy">Gizlilik politikası</a>
           </div>
         </div>
         <div class="product-device">
@@ -43,25 +55,25 @@
 
       <section class="content-section">
         <div class="section-heading compact">
-          <p class="eyebrow">Öne çıkanlar</p>
-          <h2>Saha ağlarında hızlı kontrol</h2>
+          <p class="eyebrow" data-i18n="product.featuresEyebrow">Öne çıkanlar</p>
+          <h2 data-i18n="product.featuresTitle">Saha ağlarında hızlı kontrol</h2>
         </div>
         <div class="info-grid">
           <article>
-            <h3>Modbus TCP keşfi</h3>
-            <p>Yerel ağ aralığında erişilebilir cihazları arar ve Modbus TCP port durumunu kontrol eder.</p>
+            <h3 data-i18n="product.feature1Title">Modbus TCP keşfi</h3>
+            <p data-i18n="product.feature1Text">Yerel ağ aralığında erişilebilir cihazları arar ve Modbus TCP port durumunu kontrol eder.</p>
           </article>
           <article>
-            <h3>Cihaz kimliği</h3>
-            <p>Destekleyen cihazlarda Modbus cihaz kimliği bilgilerini ve üretici bilgisini okunabilir hale getirir.</p>
+            <h3 data-i18n="product.feature2Title">Cihaz kimliği</h3>
+            <p data-i18n="product.feature2Text">Destekleyen cihazlarda Modbus cihaz kimliği bilgilerini ve üretici bilgisini okunabilir hale getirir.</p>
           </article>
           <article>
-            <h3>Raporlama</h3>
-            <p>Saha kontrollerinde bulunan cihazları listelemek ve paylaşılabilir rapor çıktıları üretmek için kullanılır.</p>
+            <h3 data-i18n="product.feature3Title">Raporlama</h3>
+            <p data-i18n="product.feature3Text">Saha kontrollerinde bulunan cihazları listelemek ve paylaşılabilir rapor çıktıları üretmek için kullanılır.</p>
           </article>
           <article>
-            <h3>Yerel çalışma</h3>
-            <p>Tarama işlemleri kullanıcının bağlı olduğu yerel ağda yapılır; uygulama hesap gerektirmez.</p>
+            <h3 data-i18n="product.feature4Title">Yerel çalışma</h3>
+            <p data-i18n="product.feature4Text">Tarama işlemleri kullanıcının bağlı olduğu yerel ağda yapılır; uygulama hesap gerektirmez.</p>
           </article>
         </div>
       </section>
@@ -69,21 +81,21 @@
       <section class="content-section muted-section">
         <div class="detail-grid">
           <article>
-            <h2>Platformlar</h2>
+            <h2 data-i18n="product.platforms">Platformlar</h2>
             <div class="skill-cloud">
               <span>iOS</span>
               <span>Android</span>
               <span>Modbus TCP</span>
-              <span>Yerel ağ</span>
-              <span>Saha aracı</span>
+              <span data-i18n="global.localNetwork">Yerel ağ</span>
+              <span data-i18n="global.fieldTool">Saha aracı</span>
             </div>
           </article>
           <article>
-            <h2>Mağaza bağlantıları</h2>
-            <p>App Store ve Google Play bağlantıları yayınlandıktan sonra bu sayfaya eklenecek.</p>
+            <h2 data-i18n="product.storeLinks">Mağaza bağlantıları</h2>
+            <p data-i18n="product.storeText">App Store ve Google Play bağlantıları yayınlandıktan sonra bu sayfaya eklenecek.</p>
             <div class="app-links">
-              <a href="/support/modbus-explorer.html">Destek sayfası</a>
-              <a href="/legal/privacy/modbus-explorer.html">Gizlilik politikası</a>
+              <a href="/support/modbus-explorer.html" data-i18n="global.supportPage">Destek sayfası</a>
+              <a href="/legal/privacy/modbus-explorer.html" data-i18n="global.privacyPolicy">Gizlilik politikası</a>
             </div>
           </article>
         </div>
@@ -91,11 +103,11 @@
 
       <section class="contact-band">
         <div>
-          <p class="eyebrow">İletişim</p>
-          <h2>Modbus Explorer hakkında destek iste</h2>
-          <p>Kurulum, yerel ağ izni, cihaz keşfi veya raporlama ile ilgili sorular için e-posta gönderebilirsin.</p>
+          <p class="eyebrow" data-i18n="global.contact">İletişim</p>
+          <h2 data-i18n="product.contactTitle">Modbus Explorer hakkında destek iste</h2>
+          <p data-i18n="product.contactText">Kurulum, yerel ağ izni, cihaz keşfi veya raporlama ile ilgili sorular için e-posta gönderebilirsin.</p>
         </div>
-        <a class="button primary" href="mailto:hsnbrn@me.com?subject=Modbus%20Explorer%20Destek">Mail gönder</a>
+        <a class="button primary" href="mailto:hsnbrn@me.com?subject=Modbus%20Explorer%20Destek" data-i18n="global.sendMail">Mail gönder</a>
       </section>
     </main>
 
@@ -103,5 +115,6 @@
       <span>HB Projects</span>
       <span>© 2026</span>
     </footer>
+    <script src="/i18n.js?v=1"></script>
   </body>
 </html>

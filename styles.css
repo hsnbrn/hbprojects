@@ -91,6 +91,27 @@ img {
   color: var(--ink);
 }
 
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding-left: 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.language-switcher select {
+  min-height: 34px;
+  padding: 0 30px 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font: inherit;
+}
+
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(360px, 0.84fr);
@@ -859,6 +880,10 @@ h3 {
     gap: 10px;
     overflow-x: auto;
     font-size: 0.9rem;
+  }
+
+  .language-switcher {
+    flex: 0 0 auto;
   }
 
   h1 {
