@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/gizlilik-politikasi",
+      "destination": "/legal/privacy/se-loader.html"
+    }
+  ]
+}

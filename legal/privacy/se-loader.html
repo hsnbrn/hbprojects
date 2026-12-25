@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr" data-page="se-loader-privacy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SE Loader gizlilik politikası: yerel ağ, cihaz yedekleri, isteğe bağlı bulut, teknik günlükler ve veri kontrolü."><meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.hb-projects.net/gizlilik-politikasi"><title>SE Loader Gizlilik Politikası | HB Projects</title><link rel="stylesheet" href="/styles.css?v=15"></head>
+<body><header class="site-header">
+<a class="brand" href="/" aria-label="HB Projects ana sayfa"><span class="brand-mark">HB</span><span>HB Projects</span></a>
+<nav class="nav-links" aria-label="Sayfa gezinme">
+<a href="/#apps" data-i18n="global.apps">Uygulamalar</a>
+<a href="/apps/se-loader.html">SE Loader</a>
+<a href="/support/se-loader.html" data-i18n="global.support">Destek</a>
+<a href="/gizlilik-politikasi" data-i18n="global.privacyPolicy">Gizlilik Politikası</a>
+<label class="language-switcher"><span data-i18n="global.language">Dil</span><select id="language-select" aria-label="Dil seçimi">
+<option value="tr">Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="az">Azərbaycanca</option></select></label>
+</nav></header><main><section class="subpage-hero narrow-hero" lang="tr" translate="no"><div><h1>SE Loader — Gizlilik Politikası</h1><p><strong>Son güncelleme: 18 Kasım 2026</strong></p></div></section><section class="policy-content" id="privacy-policy-text" lang="tr" translate="no"><article><h2>1. Giriş</h2><p>SE Loader, Schneider Electric endüstriyel otomasyon cihazlarının uygulama ve konfigürasyon verilerini yedeklemek ve geri yüklemek amacıyla geliştirilmiş bir mobil uygulamadır.</p>
+<p>Kullanıcılarımızın gizliliğine, endüstriyel verilerin güvenliğine ve kişisel verilerin korunmasına önem veriyoruz.</p>
+<p>Bu Gizlilik Politikası; SE Loader'ın hangi verilere eriştiğini, bu verilerin nasıl işlendiğini, nerede saklandığını ve kullanıcıların verileri üzerindeki kontrol haklarını açıklamaktadır.</p>
+<p>SE Loader'ın temel çalışma prensibi, cihazlarla doğrudan yerel ağ üzerinden haberleşmek ve yedek dosyalarını kullanıcının kontrolünde tutmaktır.</p></article>
+<article><h2>2. Veri Sorumlusu ve İletişim</h2><p><strong>Uygulama:</strong> SE Loader</p>
+<p><strong>Geliştirici / Yayıncı:</strong> HB Projects</p>
+<p><strong>Ülke:</strong> Türkiye</p>
+<p><strong>Gizlilik ve destek iletişimi:</strong> <a href="mailto:hsnbrn@me.com">hsnbrn@me.com</a></p>
+<p>Kişisel verilerin korunmasıyla ilgili taleplerinizi yukarıdaki iletişim adresine gönderebilirsiniz.</p></article>
+<article><h2>3. Uygulamanın Eriştiği Veriler</h2><p>SE Loader, kullanıcının başlattığı işlemleri gerçekleştirebilmek amacıyla aşağıdaki teknik bilgilere erişebilir.</p>
+<h3>3.1. Yerel ağ bilgileri</h3>
+<ul><li>Telefonun yerel IP adresi.</li><li>Alt ağ maskesi ve ağ geçidi bilgileri.</li><li>Yerel ağdaki erişilebilir endüstriyel cihazların IP adresleri.</li><li>Cihazların haberleşme portları ve bağlantı durumları.</li></ul>
+<p>Bu bilgiler, kullanıcının yerel ağındaki cihazları keşfetmek ve onlarla haberleşmek amacıyla kullanılır.</p>
+<h3>3.2. Endüstriyel cihaz bilgileri</h3>
+<ul><li>Cihaz üreticisi.</li><li>Ürün modeli ve tam ürün referansı.</li><li>Firmware ve donanım revizyon bilgileri.</li><li>Cihazın haberleşme özellikleri.</li><li>Kullanılabilir olduğunda cihazın teknik kimlik bilgileri.</li></ul>
+<p>Bu veriler cihazların doğru tanınması, uygun haberleşme yönteminin seçilmesi ve yedeklerin uyumlu cihazlarla eşleştirilmesi için işlenir.</p>
+<h3>3.3. Yedekleme dosyaları</h3>
+<p>SE Loader, kullanıcının talebi üzerine endüstriyel cihazlardan uygulama, konfigürasyon, parametre ve ilgili proje dosyalarını okuyabilir.</p>
+<p>Bu veriler ZIP biçiminde yedeklenebilir. Yedeklerin bütünlüğünü doğrulamak amacıyla dosya boyutu, SHA-256 kontrol değeri ve teknik metadata bilgileri saklanabilir.</p>
+<p>Yedek dosyaları, kullanıcı tarafından seçilen proje ve klasör düzeni içerisinde telefonun yerel depolama alanında tutulur.</p>
+<p><strong>SE Loader, bu dosyaları geliştiricinin sahip olduğu merkezi bir sunucuya otomatik olarak yüklemez.</strong></p></article>
+<article><h2>4. Bulut Yedekleme</h2><p>Bulut yedekleme isteğe bağlıdır ve uygulamanın temel yerel yedekleme işlevlerini kullanmak için zorunlu değildir.</p>
+<p>Desteklenen bulut hizmetleri:</p>
+<ul><li><strong>iOS:</strong> Apple iCloud Drive</li><li><strong>Android:</strong> Google Drive</li></ul>
+<p>Bulut bağlantısı kullanıcı tarafından başlatılır.</p>
+<p>Kullanıcı bulut yedeklemeyi etkinleştirdiğinde SE Loader, yedek dosyalarını kullanıcının ilgili bulut hesabındaki SE Loader klasörüne aktarabilir.</p>
+<p>Bulut hizmetine aktarılan dosyalar ilgili hizmet sağlayıcısının altyapısında saklanır.</p>
+<p>Bulut verilerinin saklandığı ülke ve sunucular, seçilen hizmet sağlayıcısının politikalarına ve kullanıcının hesap yapılandırmasına bağlı olarak değişebilir; Türkiye dışında işleme veya saklama söz konusu olabilir.</p>
+<p>Bulut hizmetlerinin kendi gizlilik ve güvenlik koşulları da geçerlidir.</p>
+<h3>Google Drive erişimi</h3>
+<p>Android sürümünde Google Drive bağlantısı, Google'ın resmî yetkilendirme mekanizması üzerinden gerçekleştirilir.</p>
+<p>SE Loader, bulut yedekleme ve geri yükleme işlevleri için gerekli sınırlı dosya erişim yetkilerini kullanmayı esas alır.</p>
+<p>Google Drive üzerinden erişilen kullanıcı verileri reklam hedefleme, profil oluşturma, satış veya uygulamanın yedekleme işlevi dışında bir amaçla kullanılmaz.</p>
+<h3>Bulut hesabını kaldırma</h3>
+<p>Kullanıcı, Bulut Yedekleme ayarlarından bağlantısını kaldırabilir ve otomatik yedeklemeyi kapatabilir.</p>
+<p><strong>Bulut hesabının SE Loader'dan kaldırılması, kullanıcının iCloud Drive veya Google Drive hesabındaki mevcut dosyaların silinmesi anlamına gelmez.</strong></p>
+<p>Buluttaki yedeklerin silinmesi, ilgili bulut hizmeti üzerinden kullanıcı tarafından yönetilir.</p></article>
+<article><h2>5. Kullanıcı Adları, Parolalar ve Bağlantı Profilleri</h2><p>Bazı endüstriyel cihazlarla haberleşmek için kullanıcı adı ve parola gerekebilir.</p>
+<p>SE Loader, bağlantı bilgilerinin kaydedilmesini isteğe bağlı olarak sunar.</p>
+<p>Kaydedilen hassas bağlantı bilgileri işletim sisteminin güvenli saklama mekanizmaları kullanılarak korunur. iOS üzerinde Keychain, Android üzerinde ilgili güvenli depolama mekanizmaları kullanılır.</p>
+<p>Parolalar, yedek ZIP dosyalarının veya yedek manifestlerinin içeriğine eklenmez.</p>
+<p>Cihazla kurulan bağlantının güvenliği, hedef cihazın desteklediği haberleşme protokolüne de bağlıdır. Desteklenen durumlarda TLS korumalı bağlantılar kullanılabilir. Eski veya şifrelenmemiş protokollerde aynı düzeyde aktarım gizliliği sağlanamayabilir.</p>
+<p>Kullanıcılara endüstriyel cihazlarla güvenilir ve yetkilendirilmiş ağlar üzerinden haberleşmeleri önerilir.</p></article>
+<article><h2>6. Terminal ve Teknik Tanılama Kayıtları</h2><p>SE Loader, haberleşme ve dosya aktarım işlemlerinin izlenebilmesi için teknik olay kayıtları oluşturabilir.</p>
+<p>Bu kayıtlar aşağıdaki bilgileri içerebilir:</p>
+<ul><li>İşlem zamanı.</li><li>Cihazın IP adresi ve ürün referansı.</li><li>Bağlantı başlatma ve sonlandırma olayları.</li><li>Haberleşme protokolü.</li><li>Yedekleme ve geri yükleme işlem aşamaları.</li><li>Dosya bütünlüğü doğrulama sonuçları.</li><li>Hata kodları ve teknik hata açıklamaları.</li></ul>
+<p>Terminal ekranındaki kayıtlar ile teknik tanılama günlükleri birbirinden ayrı olarak tutulabilir.</p>
+<p>Terminal ekranındaki <strong>Temizle</strong> işlemi, teknik tanılama günlüklerinin de silindiği anlamına gelmez.</p>
+<p>Teknik kayıtlar uygulamanın yerel depolama alanında tutulur ve uygulamanın kayıt saklama ve temizleme kurallarına tabidir.</p>
+<p><strong>Tanılama kayıtları, kullanıcının açıkça paylaşmayı tercih ettiği durumlar dışında geliştiriciye otomatik olarak gönderilmez.</strong></p>
+<p>Kullanıcı teknik destek amacıyla kayıtları paylaşırsa, paylaşılan kayıtlar yalnız destek talebinin incelenmesi, hatanın tespiti ve çözülmesi amaçlarıyla kullanılabilir.</p></article>
+<article><h2>7. Verilerin Paylaşılması</h2><p>SE Loader'ın yerel ağ üzerinde çalışan temel Backup/Restore işlevleri, kullanıcının endüstriyel proje dosyalarını geliştirici sunucularına göndermeyi gerektirmez.</p>
+<p>Veri aktarımı aşağıdaki durumlarda gerçekleşebilir:</p>
+<ol><li>Kullanıcının yerel ağdaki bir endüstriyel cihazla haberleşme başlatması.</li><li>Kullanıcının isteğe bağlı bulut yedeklemeyi etkinleştirmesi.</li><li>Kullanıcının teknik kayıtları veya dosyaları destek amacıyla paylaşması.</li><li>Uygulanabilir hukuk kapsamında yetkili makamların usulüne uygun ve bağlayıcı bir talebinin bulunması.</li></ol>
+<p>SE Loader kullanıcıların kişisel verilerini veya endüstriyel proje dosyalarını reklam amacıyla satmaz.</p>
+<p>Bulut bağlantısı için kullanılan veriler ve dosyalar, ilgili bulut hizmetinin sağlanması dışında reklam veya pazarlama profillemesi amacıyla kullanılmaz.</p></article>
+<article><h2>8. Veri Güvenliği</h2><p>SE Loader, kullanıcı dosyalarının ve bağlantı bilgilerinin korunması için uygun teknik önlemleri kullanmayı amaçlar.</p>
+<p>Bunlar arasında:</p>
+<ul><li>Yerel uygulama depolama alanı.</li><li>Hassas kimlik bilgilerinin güvenli saklanması.</li><li>Desteklenen bağlantılarda TLS.</li><li>ZIP ve SHA-256 bütünlük doğrulaması.</li><li>Cihaz referansı ve uyumluluk kontrolleri.</li><li>Kullanıcı tarafından başlatılan yedekleme ve geri yükleme işlemleri.</li></ul>
+<p>bulunur.</p>
+<p>Bununla birlikte hiçbir dijital saklama veya haberleşme yöntemi mutlak güvenlik garantisi sunmaz.</p>
+<p>Kullanıcı, telefonunun, yerel ağının, endüstriyel cihazlarının ve bulut hesabının güvenliğinden sorumludur.</p></article>
+<article><h2>9. Veri Saklama ve Silme</h2><p>SE Loader'da oluşturulan yerel yedekler, kullanıcı tarafından silinene veya uygulama verileri kaldırılana kadar cihazda saklanabilir.</p>
+<p>Teknik tanılama günlükleri uygulamanın ilgili saklama ve dosya boyutu sınırlamalarına göre yönetilir.</p>
+<p>Bulut yedekleri, kullanıcının seçtiği bulut sağlayıcısının saklama ve silme kurallarına tabidir.</p>
+<p>Kullanıcı:</p>
+<ul><li>Yerel yedeklerini uygulama içinden yönetebilir ve silebilir.</li><li>Bulut bağlantısını kaldırabilir.</li><li>Otomatik yedeklemeyi kapatabilir.</li><li>Bulut dosyalarını ilgili sağlayıcının uygulaması veya web sitesi üzerinden silebilir.</li><li>Uygulamanın yerel verilerini işletim sisteminin sunduğu yöntemlerle kaldırabilir.</li></ul>
+<p>Uygulamayı silmek, bulut hesabındaki dosyaları otomatik olarak silmez.</p>
+<p>Teknik destek amacıyla geliştiriciye ayrıca iletilmiş veriler için silme talepleri, uygulanabilir yasal yükümlülükler dikkate alınarak değerlendirilir.</p></article>
+<article><h2>10. Lisans ve Satın Alma Bilgileri</h2><p>SE Loader, cihaz ailelerine ilişkin lisans ve kullanım hakkı durumlarını işleyebilir ve yerel olarak saklayabilir.</p>
+<p>Uygulama mağazası üzerinden satın alma işlevlerinin kullanıldığı durumlarda ödeme ve satın alma işlemleri ilgili platform sağlayıcısı tarafından yönetilir.</p>
+<p>SE Loader, kullanıcıların banka kartı veya kredi kartı bilgilerini doğrudan almak veya kendi altyapısında saklamak amacıyla tasarlanmamıştır.</p></article>
+<article><h2>11. Kişisel Verilerin İşlenme Amaçları ve Hukuki Dayanaklar</h2><p>Kişisel veri niteliği taşıyan bilgilerin işlenmesi, ilgili işleme faaliyetinin niteliğine göre:</p>
+<ul><li>Kullanıcı tarafından talep edilen uygulama işlevlerinin yerine getirilmesi.</li><li>Uygulamanın güvenliğinin ve teknik işleyişinin sağlanması.</li><li>Kullanıcının başlattığı destek talebinin değerlendirilmesi.</li><li>Uygulanabilir hukuki yükümlülüklerin yerine getirilmesi.</li></ul>
+<p>amaçlarıyla sınırlıdır.</p>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 5. maddesi kapsamında, ilgili somut faaliyet için geçerli olmak üzere sözleşmenin kurulması veya ifası, hukuki yükümlülük ve meşru menfaat gibi işleme şartları değerlendirilebilir.</p>
+<p>Açık rızanın gerekli olduğu faaliyetlerde ilgili kişiden ayrıca açık rıza alınır.</p>
+<p>Bulut bağlantısının kullanıcı tarafından isteğe bağlı olarak etkinleştirilmesi, ilgili hizmetin başlatılması bakımından bir kullanıcı tercihidir; kişisel verilerin işlenmesi için gerekli diğer yasal yükümlülükleri ortadan kaldırmaz.</p></article>
+<article><h2>12. Kullanıcı Hakları</h2><p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi kapsamında, şartları oluştuğunda aşağıdaki haklara sahipsiniz:</p>
+<ul><li>Kişisel verilerinizin işlenip işlenmediğini öğrenme.</li><li>İşlenen kişisel verileriniz hakkında bilgi talep etme.</li><li>Verilerin işlenme amacını öğrenme.</li><li>Verilerin yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri öğrenme.</li><li>Yanlış veya eksik verilerin düzeltilmesini isteme.</li><li>Yasal koşullar çerçevesinde verilerin silinmesini veya yok edilmesini isteme.</li><li>Kanunda öngörülen diğer haklarınızı kullanma.</li></ul>
+<p>Bu haklara ilişkin başvurularınızı gizlilik iletişim adresimize iletebilirsiniz.</p>
+<p>Yalnızca kullanıcının telefonunda veya kendi bulut hesabında bulunan ve geliştiricinin erişiminde olmayan dosyaların yönetimi, ilgili kullanıcı ve hizmet sağlayıcısı tarafından gerçekleştirilir.</p></article>
+<article><h2>13. Çocukların Gizliliği</h2><p>SE Loader, endüstriyel otomasyon alanında çalışan profesyoneller ve yetkili teknik kullanıcılar için tasarlanmıştır.</p>
+<p>Çocuklara yönelik bir uygulama değildir ve çocuklardan bilerek kişisel veri toplama amacı taşımaz.</p></article>
+<article><h2>14. Gizlilik Politikasındaki Değişiklikler</h2><p>Bu politika, uygulamanın özellikleri, kullanılan hizmetler veya yasal gerekliliklerde meydana gelen değişiklikler doğrultusunda güncellenebilir.</p>
+<p>Güncel sürüm bu sayfada yayımlanır.</p>
+<p>Önemli değişiklikler için yürürlükteki mevzuatın gerektirdiği ek bilgilendirme veya izin işlemleri uygulanır.</p></article>
+<article><h2>15. İletişim</h2><p>SE Loader'ın gizlilik uygulamaları, kişisel veri talepleri veya güvenlikle ilgili sorularınız için:</p>
+<p><strong>Yayıncı:</strong> HB Projects</p>
+<p><strong>E-posta:</strong> <a href="mailto:hsnbrn@me.com">hsnbrn@me.com</a></p>
+<p><strong>Ülke:</strong> Türkiye</p>
+<hr>
+<p><strong>SE Loader — Endüstriyel cihazlarınızın yedekleri, sizin kontrolünüzde.</strong></p></article></section></main><footer class="site-footer"><span>HB Projects</span><a href="/gizlilik-politikasi" data-i18n="global.privacyPolicy">Gizlilik Politikası</a><span>© 2026</span></footer><script src="/i18n.js?v=122"></script></body></html>

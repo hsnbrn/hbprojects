@@ -16,7 +16,7 @@ const translations = {
     "global.privacy": "Gizlilik",
     "global.contact": "İletişim",
     "global.language": "Dil",
-    "global.privacyPolicy": "Gizlilik politikası",
+    "global.privacyPolicy": "Gizlilik Politikası",
     "global.supportPage": "Destek sayfası",
     "global.sendMail": "Mail gönder",
     "global.localNetwork": "Yerel ağ",
@@ -361,7 +361,7 @@ function translateTextNodes(language) {
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
     acceptNode(node) {
       const parent = node.parentElement;
-      if (!parent || parent.closest("script, style, select, [data-i18n]")) {
+      if (!parent || parent.closest("script, style, select, [data-i18n], [translate='no']")) {
         return NodeFilter.FILTER_REJECT;
       }
       const original = node.__hbOriginalText || normalizeText(node.textContent);

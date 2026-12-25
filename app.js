@@ -24,7 +24,22 @@ const apps = [
       { label: "GitHub", href: "https://github.com/hsnbrn/modbuSIS" },
       { label: "Kaynak kod", href: "https://github.com/hsnbrn/modbuSIS/blob/main/modbuSIS.py" }
     ]
+  },
+  {
+    name: "SE Loader",
+    status: "Geliştirme",
+    summary: "Schneider Electric cihazlarının uygulama ve konfigürasyon yedeklerini telefonunuzda tutar; doğrulanmış cihaz profillerinde Backup / Restore ve isteğe bağlı bulut yedekleme sunar.",
+    platforms: ["iOS", "Android"],
+    tags: ["Backup / Restore", "FTP / FTPS", "Modbus TCP"],
+    image: "assets/se-loader/summary-iphone14.png",
+    screenshot: true,
+    links: [
+      { label: "Detaylar", href: "apps/se-loader.html" },
+      { label: "Destek", href: "support/se-loader.html" },
+      { label: "Gizlilik Politikası", href: "/gizlilik-politikasi" }
+    ]
   }
+
 ];
 
 const appGrid = document.querySelector("#app-grid");
@@ -47,7 +62,14 @@ function renderApps() {
     const image = document.createElement("img");
     image.src = app.image;
     image.alt = `${app.name} ekran görüntüsü`;
-    preview.append(image);
+    if (app.screenshot) {
+      const screen = document.createElement("div");
+      screen.className = "se-loader-screen";
+      screen.append(image);
+      preview.append(screen);
+    } else {
+      preview.append(image);
+    }
 
     const content = document.createElement("div");
     content.className = "app-content";
