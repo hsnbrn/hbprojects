@@ -4,29 +4,79 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
+<meta name="description" content="Arkadaşlarını haritada gör, birini takip et, konvoyda kimse kaybolmasın.">
 <link rel="canonical" href="https://www.hb-projects.net/birlikte/">
 <title>Birlikte: Yolda | HB Projects</title>
 <link rel="stylesheet" href="/styles.css">
+<style>
+.b-tel{position:relative;width:min(270px,72vw);padding:8px;border-radius:34px;background:#18191b;box-shadow:var(--shadow);justify-self:center}
+.b-tel img,.b-tel video,.b-bos{display:block;width:100%;height:auto;border-radius:27px;background:#1e293b}
+.b-yakin{width:min(320px,80vw);justify-self:center}.b-yakin img{width:100%;height:auto;border-radius:20px;box-shadow:var(--shadow)}
+.b-bos{display:grid;place-items:center;aspect-ratio:9/20;padding:20px;color:#cbd5e1;text-align:center;font-size:.9rem}
+.b-oynat{position:absolute;inset:8px;display:grid;place-items:center;padding:0;border:0;border-radius:27px;background:transparent;cursor:pointer}
+.b-oynat span{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.b-oynat span::after{content:"";margin-left:6px;border-style:solid;border-width:14px 0 14px 23px;border-color:transparent transparent transparent #151719}
+.b-oynat:focus-visible{outline:4px solid #3b82f6;outline-offset:4px}
+.b-oynuyor .b-oynat span{opacity:0}
+.b-blok{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(28px,6vw,88px);padding:clamp(40px,5vw,68px) clamp(18px,5vw,72px);max-width:1180px}
+.b-serit:nth-of-type(even){background:#edf4f0}
+.b-blok h2{max-width:18ch}
+.b-blok p{max-width:58ch;margin:16px 0 0;color:#38414a;font-size:1.08rem;line-height:1.58}
+.b-kapak h1{max-width:12ch}
+.b-kapak .hero-actions{margin-top:26px}
+.b-kisa{padding:clamp(40px,5vw,68px) clamp(18px,5vw,72px)}
+.b-kisa ul,.b-adim ul{margin:12px 0 0;padding-left:20px;color:#38414a;line-height:1.6}
+.b-kisa li+li,.b-adim li+li{margin-top:8px}
+.b-icindekiler{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.b-icindekiler a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-weight:750}
+.b-adim{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,72px);align-items:start;padding:clamp(36px,4vw,56px) clamp(18px,5vw,72px);max-width:1180px;border-top:1px solid var(--line);scroll-margin-top:90px}
+.b-adim.tek{grid-template-columns:minmax(0,1fr)}
+.b-adim h2{font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.12}
+.b-adim h3{margin-top:26px}
+.b-adim p{max-width:62ch;margin:14px 0 0;color:#38414a;line-height:1.6}
+.b-adim ol{max-width:62ch;margin:16px 0 0;padding-left:24px;color:#38414a;line-height:1.6}
+.b-adim ol li+li{margin-top:10px}
+.b-not{max-width:62ch;margin-top:18px;padding:14px 16px;border-radius:8px;background:var(--teal);color:#1d3b31;line-height:1.55}
+@media (max-width:760px){.b-blok,.b-adim{grid-template-columns:minmax(0,1fr)}.b-adim{scroll-margin-top:130px}}
+</style>
 </head>
 <body>
 <header class="site-header">
 <a class="brand" href="/" aria-label="HB Projects ana sayfa"><span class="brand-mark">HB</span><span>HB Projects</span></a>
 <nav class="nav-links" aria-label="Sayfa gezinme">
 <a href="/birlikte/">Birlikte: Yolda</a>
+<a href="/birlikte/kilavuz.html">Kullanım Kılavuzu</a>
 <a href="/birlikte/gizlilik.html">Gizlilik Politikası</a>
 <a href="/birlikte/kosullar.html">Kullanım Koşulları</a>
 <a href="/birlikte/hesap-silme.html">Hesap silme</a>
 </nav>
 </header>
 <main>
-<section class="subpage-hero narrow-hero"><div><h1>Birlikte: Yolda</h1><p>Konvoyda kimse kaybolmasın. Birlikte sürüş ve navigasyon uygulaması.</p></div></section>
-<section class="policy-content">
-<article><h2>Destek</h2>
-<p>Soruların, önerilerin ve şikâyetlerin için: <a href="mailto:hsnbrn@me.com">hsnbrn@me.com</a></p></article>
-<article><h2>Sık sorulanlar</h2>
-<ul><li>Arkadaşlarım beni görmüyor: Grupta “Bu gruba görünüyorum” anahtarını aç ve telefonunun ayarlarından konum iznini “Her zaman” yap.</li><li>Birini engellemek ya da şikâyet etmek istiyorum: Kişinin yanındaki üç noktaya dokun.</li><li>Hesabımı silmek istiyorum: Yukarıdaki “Hesap silme” sayfasına bak.</li></ul></article>
-</section>
+<section class="b-serit"><div class="b-blok"><div class="b-kapak"><h1>Birlikte: Yolda</h1><p>Birkaç arabayla yola çıkınca kimse kaybolmasın. Arkadaşlarını haritada görürsün, birini takip edersin, o nereye saparsa rotan da oraya döner.</p><div class="hero-actions"><a class="button primary" href="/birlikte/kilavuz.html">Kullanım kılavuzu</a></div></div><div class="b-tel"><video muted playsinline autoplay loop poster="medya/konvoy-video.jpg" width="720" height="1280" aria-label="Video: solda konvoy çizgisi, Ayşe 3,4 km önde, Mehmet 1,3 km arkada"><source src="medya/konvoy-video.mp4" type="video/mp4"></video><button type="button" class="b-oynat" aria-label="Videoyu oynat ya da durdur"><span aria-hidden="true"></span></button></div></div></section>
+<section class="b-serit"><div class="b-blok"><div><h2>Bütün konvoy tek bakışta</h2><p>Ekranın solundaki konvoy çizgisi kimin önde, kimin arkada olduğunu ve aranızdaki mesafeyi gösterir. Takip ettiğin kişinin hızı da adının altında yazar. Arkasındaki harita soluk durur, yazılar bir bakışta okunur.</p></div><div class="b-yakin"><img src="medya/konvoy-yakin.jpg" alt="Sürüş ekranının solunda konvoy çizgisi: Ayşe önde, sen ortada, Mehmet arkada" width="640" height="1160" loading="lazy"></div></div></section>
+<section class="b-serit"><div class="b-blok"><div><h2>Öndeki arabayı gözden kaçırsan da olur</h2><p>Takip ettiğin kişinin geçtiği yoldan gidebilir ya da en kısa yoldan arkasına çıkabilirsin. O yol değiştirince rotan kendiliğinden yenilenir, aranızdaki mesafeyi hep görürsün.</p></div><div class="b-tel"><img src="medya/takip-sec.jpg" alt="Ayşe Demir kartında iki seçenek: onun gittiği yoldan, en kısa yoldan arkasına çık" width="720" height="1280" loading="lazy"></div></div></section>
+<section class="b-serit"><div class="b-blok"><div><h2>İstediğini yazman yeter</h2><p>Menülerde dolaşma. Hızlı işlem’e “Ayşe’yi takip et” yaz, çıkan satıra dokun, yol tarifi başlasın.</p></div><div class="b-tel"><video muted playsinline preload="none" poster="medya/hizli-islem-video.jpg" width="720" height="1280" aria-label="Video: Hızlı işlem kutusuna Ayşe’yi takip et yazılıyor ve takip başlıyor"><source src="medya/hizli-islem-video.mp4" type="video/mp4"></video><button type="button" class="b-oynat" aria-label="Videoyu oynat ya da durdur"><span aria-hidden="true"></span></button></div></div></section>
+<section class="b-serit"><div class="b-blok"><div><h2>Hedefi bir kişi seçer, herkes yola çıkar</h2><p>Gruba ortak bir hedef ve duraklar koy. Gruptaki herkes tek dokunuşla kendi rotasını açar, kimin ne zaman varacağını da görürsünüz.</p></div><div class="b-tel"><img src="medya/ortak-hedef.jpg" alt="Grubun ortak hedefi ve durakları" width="720" height="1280" loading="lazy"></div></div></section>
+<section class="b-serit"><div class="b-blok"><div><h2>Telefona uzanmadan konuşun</h2><p>Grup interkomu arabalar arasında telsiz gibi çalışır. Dönüşler, yol uyarıları ve gelen mesajlar yüksek sesle okunur.</p></div><div class="b-tel"><img src="medya/takip.jpg" alt="Takip ekranı: altta mikrofon ve hoparlör düğmeleri" width="720" height="1280" loading="lazy"></div></div></section>
+<section class="b-serit"><div class="b-blok"><div><h2>Seni kimin göreceğine sen karar verirsin</h2><p>Görünürlüğü her grup için ayrı açıp kapatırsın. Evin gibi yerleri gizli bölge yaparsan oradayken konumun kimseye gönderilmez.</p></div><div class="b-tel"><img src="medya/gorunurluk.jpg" alt="Görünürlük ekranında her grubun kendi anahtarı" width="720" height="1280" loading="lazy"></div></div></section>
+<section class="b-kisa"><h2>Destek</h2>
+<p>Soruların, önerilerin ve şikâyetlerin için: <a href="mailto:hsnbrn@me.com"><strong>hsnbrn@me.com</strong></a></p>
+<ul>
+<li><strong>Arkadaşlarım beni görmüyor:</strong> Grupta görünürlüğünü aç ve telefonunun ayarlarından konum iznini “Her zaman” yap.</li>
+<li><strong>Birini engellemek ya da şikâyet etmek istiyorum:</strong> Kişinin yanındaki üç noktaya dokun.</li>
+<li><strong>Hesabımı silmek istiyorum:</strong> <a href="/birlikte/hesap-silme.html">Hesap silme</a> sayfasına bak.</li>
+</ul></section>
 </main>
 <footer class="site-footer"><span>HB Projects</span><a href="/birlikte/gizlilik.html">Gizlilik Politikası</a><span>© 2026</span></footer>
+<script>
+document.querySelectorAll('.b-tel video').forEach(v => {
+  const kutu = v.parentElement;
+  v.addEventListener('play', () => kutu.classList.add('b-oynuyor'));
+  v.addEventListener('pause', () => kutu.classList.remove('b-oynuyor'));
+  if (!v.paused) kutu.classList.add('b-oynuyor');
+  if (v.autoplay && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.autoplay = false; v.pause(); }
+  kutu.querySelector('button').addEventListener('click', () => { if (v.paused) v.play().catch(() => {}); else v.pause(); });
+});
+</script>
 </body>
 </html>
