@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; font-src 'self'; worker-src blob:; child-src blob:; connect-src https://yldgblegfqzpngktvtjy.supabase.co https://tiles.openfreemap.org; base-uri 'none'; form-action 'none'">
+<title>Canlı yolculuk | Birlikte</title>
+<meta property="og:title" content="Canlı yolculuk">
+<meta property="og:description" content="Nerede olduğunu ve ne zaman varacağını haritada gör.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/birlikte/izle/maplibre-gl.css?v=202701021023">
+<link rel="stylesheet" href="/birlikte/izle/izle.css?v=202701021023">
+</head>
+<body data-server="https://yldgblegfqzpngktvtjy.supabase.co" data-key="sb_publishable_AP4eJFq6HIT_ZgNP5R9HnA_MYrhLzkB">
+<div id="map" aria-hidden="true"></div>
+<button id="center" type="button" hidden><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="2"/></svg></button>
+<main id="card">
+<h1 id="title" aria-live="polite">…</h1>
+<div id="arrival" hidden><span id="arrivalLabel"></span> <strong id="arrivalTime"></strong> <span id="left"></span></div>
+<p id="note" aria-live="polite"></p>
+<footer><a href="/birlikte/">Birlikte: Yolda</a><a id="privacy" href="/birlikte/gizlilik.html"></a></footer>
+</main>
+<noscript>Bu sayfa için JavaScript gerekir.</noscript>
+<script src="/birlikte/izle/maplibre-gl.js?v=202701021023" async id="maplib"></script>
+<script src="/birlikte/izle/izle.js?v=202701021023"></script>
+</body>
+</html>
