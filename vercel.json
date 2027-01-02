@@ -1,4 +1,26 @@
 {
+  "redirects": [
+    {
+      "source": "/birlikte",
+      "destination": "https://birlikteyolda.com/tr/app",
+      "permanent": false
+    },
+    {
+      "source": "/birlikte/",
+      "destination": "https://birlikteyolda.com/tr/app",
+      "permanent": false
+    },
+    {
+      "source": "/birlikte/index.html",
+      "destination": "https://birlikteyolda.com/tr/app",
+      "permanent": false
+    },
+    {
+      "source": "/birlikte/kilavuz.html",
+      "destination": "https://birlikteyolda.com/tr/guide",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/gizlilik-politikasi",
